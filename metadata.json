@@ -1,0 +1,6 @@
+{
+  "name": "MUTQIN",
+  "description": "Aplikasi Setoran Hafalan Al-Qur'an Digital dengan Gaya Neo Brutalism, menghubungkan Santri dan Ustadz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
